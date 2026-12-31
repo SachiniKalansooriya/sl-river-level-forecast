@@ -1,1 +1,3 @@
 data/raw/
+reports/test_predictions_*.csv
+__pycache__/

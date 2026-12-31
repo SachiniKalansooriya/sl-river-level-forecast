@@ -1,0 +1,161 @@
+hours_ahead,station,moving,low,high
+6,Badalgama,False,-0.062,0.068
+6,Baddegama,False,-0.107,0.123
+6,Deraniyagala,False,-0.192,0.237
+6,Dunamale,False,-0.117,0.17
+6,Ellagawa,False,-0.145,0.16
+6,Galgamuwa,False,-0.054,0.067
+6,Giriulla,False,-0.15,0.199
+6,Glencourse,False,-0.23,0.273
+6,Hanwella,False,-0.153,0.144
+6,Holombuwa,False,-0.125,0.185
+6,Horowpothana,False,-0.059,0.084
+6,Kalawellawa (Millakanda),False,-0.207,0.251
+6,Katharagama,False,-0.056,0.03
+6,Kithulgala,False,-0.213,0.187
+6,Kuda Oya,False,-0.097,0.051
+6,Magura,False,-0.216,0.271
+6,Manampitiya,False,-0.168,0.217
+6,Moragaswewa,False,-0.095,0.095
+6,Moraketiya,False,-0.13,0.222
+6,Nagalagam Street,False,-0.161,0.155
+6,Nakkala,False,-0.088,0.064
+6,Nawalapitiya,False,-0.129,0.144
+6,Norwood,False,-0.075,0.127
+6,Padiyathalawa,False,-0.095,0.082
+6,Panadugama,False,-0.118,0.205
+6,Peradeniya,False,-0.312,0.402
+6,Pitabeddara,False,-0.124,0.186
+6,Putupaula,False,-0.166,0.175
+6,Rathnapura,False,-0.24,0.385
+6,Siyambalanduwa,False,-0.064,0.063
+6,Thaldena,False,-0.101,0.153
+6,Thalgahagoda,False,-0.076,0.101
+6,Thanamalwila,False,-0.106,0.091
+6,Thanthirimale,False,-0.072,0.047
+6,Thawalama,False,-0.202,0.43
+6,Urawa,False,-0.114,0.148
+6,Wellawaya,False,-0.121,0.102
+6,Weraganthota,False,-0.251,0.249
+6,Yaka Wewa,False,-0.024,0.008
+6,ALL,False,-0.133,0.151
+6,Badalgama,True,-0.558,0.213
+6,Baddegama,True,-0.224,0.136
+6,Deraniyagala,True,-0.677,0.34
+6,Dunamale,True,-0.312,0.336
+6,Ellagawa,True,-0.334,0.242
+6,Galgamuwa,True,-0.409,0.413
+6,Giriulla,True,-0.573,0.726
+6,Glencourse,True,-0.393,0.683
+6,Hanwella,True,-0.278,0.379
+6,Holombuwa,True,-0.573,0.723
+6,Horowpothana,True,-0.398,0.221
+6,Kalawellawa (Millakanda),True,-0.308,0.381
+6,Katharagama,True,-0.409,0.413
+6,Kithulgala,True,-0.428,0.209
+6,Kuda Oya,True,-0.511,0.495
+6,Magura,True,-0.346,0.629
+6,Manampitiya,True,-0.369,0.392
+6,Moragaswewa,True,-0.446,0.54
+6,Moraketiya,True,-0.562,0.57
+6,Nagalagam Street,True,-0.137,0.157
+6,Nakkala,True,-0.525,0.399
+6,Nawalapitiya,True,-0.725,0.202
+6,Norwood,True,-0.409,0.413
+6,Padiyathalawa,True,-0.728,0.483
+6,Panadugama,True,-0.252,0.325
+6,Peradeniya,True,-0.414,0.55
+6,Pitabeddara,True,-0.404,0.587
+6,Putupaula,True,-0.165,0.204
+6,Rathnapura,True,-0.456,0.564
+6,Siyambalanduwa,True,-0.574,0.713
+6,Thaldena,True,-0.449,0.195
+6,Thalgahagoda,True,-0.409,0.413
+6,Thanamalwila,True,-0.544,0.428
+6,Thanthirimale,True,-0.409,0.413
+6,Thawalama,True,-0.567,0.64
+6,Urawa,True,-0.41,0.479
+6,Wellawaya,True,-0.559,0.303
+6,Weraganthota,True,-0.44,0.553
+6,Yaka Wewa,True,-0.409,0.413
+6,ALL,True,-0.409,0.413
+12,Badalgama,False,-0.125,0.202
+12,Baddegama,False,-0.202,0.326
+12,Deraniyagala,False,-0.22,0.356
+12,Dunamale,False,-0.25,0.379
+12,Ellagawa,False,-0.271,0.41
+12,Galgamuwa,False,-0.187,0.358
+12,Giriulla,False,-0.243,0.464
+12,Glencourse,False,-0.346,0.931
+12,Hanwella,False,-0.28,0.358
+12,Holombuwa,False,-0.196,0.559
+12,Horowpothana,False,-0.119,0.193
+12,Kalawellawa (Millakanda),False,-0.411,0.437
+12,Katharagama,False,-0.117,0.082
+12,Kithulgala,False,-0.231,0.214
+12,Kuda Oya,False,-0.147,0.09
+12,Magura,False,-0.331,0.775
+12,Manampitiya,False,-0.242,0.34
+12,Moragaswewa,False,-0.25,0.282
+12,Moraketiya,False,-0.213,0.598
+12,Nagalagam Street,False,-0.112,0.114
+12,Nakkala,False,-0.139,0.231
+12,Nawalapitiya,False,-0.184,0.276
+12,Norwood,False,-0.108,0.24
+12,Padiyathalawa,False,-0.157,0.184
+12,Panadugama,False,-0.226,0.641
+12,Peradeniya,False,-0.383,0.523
+12,Pitabeddara,False,-0.189,0.495
+12,Putupaula,False,-0.175,0.163
+12,Rathnapura,False,-0.376,1.156
+12,Siyambalanduwa,False,-0.131,0.143
+12,Thaldena,False,-0.139,0.236
+12,Thalgahagoda,False,-0.103,0.155
+12,Thanamalwila,False,-0.174,0.206
+12,Thanthirimale,False,-0.148,0.279
+12,Thawalama,False,-0.259,0.759
+12,Urawa,False,-0.17,0.44
+12,Wellawaya,False,-0.163,0.177
+12,Weraganthota,False,-0.304,0.302
+12,Yaka Wewa,False,-0.041,0.008
+12,ALL,False,-0.194,0.283
+12,Badalgama,True,-0.856,0.646
+12,Baddegama,True,-0.296,0.243
+12,Deraniyagala,True,-0.692,0.332
+12,Dunamale,True,-0.47,0.734
+12,Ellagawa,True,-0.514,0.527
+12,Galgamuwa,True,-0.577,0.692
+12,Giriulla,True,-0.788,1.121
+12,Glencourse,True,-0.644,1.033
+12,Hanwella,True,-0.471,0.866
+12,Holombuwa,True,-0.807,0.452
+12,Horowpothana,True,-0.552,0.358
+12,Kalawellawa (Millakanda),True,-0.463,0.638
+12,Katharagama,True,-0.577,0.692
+12,Kithulgala,True,-0.552,0.205
+12,Kuda Oya,True,-0.665,0.743
+12,Magura,True,-0.561,1.07
+12,Manampitiya,True,-0.442,0.625
+12,Moragaswewa,True,-0.874,1.056
+12,Moraketiya,True,-0.866,0.761
+12,Nagalagam Street,True,-0.306,0.137
+12,Nakkala,True,-0.451,0.275
+12,Nawalapitiya,True,-0.752,0.078
+12,Norwood,True,-0.451,0.119
+12,Padiyathalawa,True,-0.771,0.763
+12,Panadugama,True,-0.225,0.705
+12,Peradeniya,True,-0.639,0.804
+12,Pitabeddara,True,-0.528,0.879
+12,Putupaula,True,-0.422,0.287
+12,Rathnapura,True,-0.656,0.927
+12,Siyambalanduwa,True,-0.606,0.792
+12,Thaldena,True,-0.411,0.218
+12,Thalgahagoda,True,-0.253,0.197
+12,Thanamalwila,True,-0.606,0.422
+12,Thanthirimale,True,-0.577,0.692
+12,Thawalama,True,-0.752,0.79
+12,Urawa,True,-0.564,0.336
+12,Wellawaya,True,-0.629,0.13
+12,Weraganthota,True,-0.506,0.388
+12,Yaka Wewa,True,-0.577,0.692
+12,ALL,True,-0.577,0.692

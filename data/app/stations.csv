@@ -1,0 +1,40 @@
+station,river,basin,latitude,longitude,alert_level_m,minor_flood_level_m,major_flood_level_m
+Badalgama,Maha Oya,Maha Oya,7.2931279607144255,79.97767925329397,5.0,6.2,9.6
+Baddegama,Gin Ganga,Gin Ganga,6.177477311875031,80.18051836126706,3.5,4.0,5.0
+Deraniyagala,Seethawaka Ganga,Kelani Ganga,6.925762947059961,80.33922404112188,4.8,5.8,6.4
+Dunamale,Aththanagalu Oya,Aththanagalu Oya,7.113033305509533,80.07900097051707,3.3,4.4,5.5
+Ellagawa,Kalu Ganga,Kalu Ganga,6.730399127799353,80.21307042256922,10.0,10.7,12.2
+Galgamuwa,Mee Oya,Mee Oya,7.968417972307392,80.26139261952191,4.84,5.94,8.0
+Giriulla,Maha Oya,Maha Oya,7.3303094121475345,80.12432086937476,5.5,6.5,7.5
+Glencourse,Kelani Ganga,Kelani Ganga,6.975736673046383,80.18660711562987,15.0,16.5,19.0
+Hanwella,Kelani Ganga,Kelani Ganga,6.910489028063102,80.08133984391833,7.0,8.0,10.0
+Holombuwa,Gurugoda Oya,Kelani Ganga,7.18861230041471,80.27381001159266,3.0,3.4,5.0
+Horowpothana,Yan Oya,Yan Oya,8.577144224946247,80.88120305584708,6.0,7.5,10.5
+Kalawellawa (Millakanda),Kuda Ganga,Kalu Ganga,6.6315078194386246,80.16073462916866,5.0,6.5,8.0
+Katharagama,Menik Ganga,Menik Ganga,6.418350424146931,81.33162402101244,4.0,4.6,6.5
+Kithulgala,Kelani Ganga,Kelani Ganga,6.985283769517581,80.42544930669654,3.0,4.0,6.0
+Kuda Oya,Kuda Oya,Kirindi Oya,6.531299778512797,81.11931312403397,6.9,8.4,8.8
+Magura,Maguru Ganga,Kalu Ganga,6.513716270509724,80.24399187228877,4.0,6.0,7.5
+Manampitiya,Mahaweli Ganga,Mahaweli Ganga,7.913305747028369,81.08904162459265,3.0,4.3,6.0
+Moragaswewa,Deduru Oya,Deduru Oya,7.731867586461941,80.24296279159842,4.75,6.0,7.0
+Moraketiya,Walawe Ganga,Walawe Ganga,6.3450504078771,80.90195373048093,3.0,5.0,7.0
+Nagalagam Street,Kelani Ganga,Kelani Ganga,6.96027242132317,79.87858326530204,1.2192,1.524,2.1336
+Nakkala,Kumbukkan Oya,Kumbukkan Oya,6.890291115719028,81.29789316071579,5.0,6.0,7.5
+Nawalapitiya,Mahaweli Ganga,Mahaweli Ganga,7.046038718801128,80.52624731051829,3.5,5.0,6.0
+Norwood,Kehelgamu Oya,Kelani Ganga,6.839557267884663,80.61239609102284,1.5,3.0,4.5
+Padiyathalawa,Maduru Oya,Maduru Oya,7.3827145879708445,81.19476999029227,4.0,4.5,6.0
+Panadugama,Nilwala Ganga,Nilwala Ganga,6.110054901814912,80.48065133051018,5.0,6.0,7.5
+Peradeniya,Mahaweli Ganga,Mahaweli Ganga,7.2641705575045075,80.5936236622826,5.0,7.0,9.0
+Pitabeddara,Nilwala Ganga,Nilwala Ganga,6.20712968715078,80.45044348808202,4.0,5.0,6.5
+Putupaula,Kalu Ganga,Kalu Ganga,6.611561688998894,80.05974948036196,3.0,4.0,5.0
+Rathnapura,Kalu Ganga,Kalu Ganga,6.689859893761882,80.38027645749384,5.2,7.5,9.5
+Siyambalanduwa,Heda Oya,Heda Oya,6.905508688496518,81.54537666124355,4.5,6.0,7.0
+Thaldena,Badulu Oya,Mahaweli Ganga,7.092702894310825,81.04865409851845,3.0,4.0,5.0
+Thalgahagoda,Nilwala Ganga,Nilwala Ganga,6.012329836481981,80.5347970941782,1.4,1.7,2.8
+Thanamalwila,Kirindi Oya,Kirindi Oya,6.44280954004885,81.13889314602751,4.0,5.0,5.5
+Thanthirimale,Malwathu Oya,Malwathu Oya,8.580763249784683,80.28400551575419,5.0,6.8,7.8
+Thawalama,Gin Ganga,Gin Ganga,6.342938049010117,80.33185946143057,4.0,6.0,7.5
+Urawa,Urubokka Ganga,Nilwala Ganga,6.236507396306039,80.56633784106945,2.5,4.0,6.0
+Wellawaya,Kirindi Oya,Kirindi Oya,6.733186416118142,81.10987205932976,4.4,5.4,5.9
+Weraganthota,Mahaweli Ganga,Mahaweli Ganga,7.329958849723429,80.98789578050872,5.0,6.0,8.0
+Yaka Wewa,Mukunu Oya,Ma Oya,8.726531670464757,80.67505377972024,4.0,5.0,6.0

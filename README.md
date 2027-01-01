@@ -3,6 +3,9 @@
 Forecasts river water levels 6 and 12 hours ahead at 39 stations in
 Sri Lanka, using an average of LightGBM and CatBoost.
 
+## Online app
+https://sl-river-forecast.streamlit.app/
+
 ## Dataset
 Kaggle: https://www.kaggle.com/datasets/sachiniimalsha/sri-lanka-hourly-river-water-levels-2025-2026
 Original source: Irrigation Department of Sri Lanka, accessed through
